@@ -60,7 +60,7 @@ Below are some of the technologies I've worked with.
 ---
 
 ## 🔗 Connect with me
-- 💼 LinkedIn: [(add your link)](https://www.linkedin.com/in/patricio-huang-a8124b1ab/)
-- 🌐 Portfolio: [(add your link)](https://patriciohuang.vercel.app/)
+- 💼 LinkedIn: [(link)](https://www.linkedin.com/in/patricio-huang-a8124b1ab/)
+- 🌐 Portfolio: [(link)](https://patriciohuang.vercel.app/)
 
 Check out my projects below 👇
